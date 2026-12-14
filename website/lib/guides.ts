@@ -62,7 +62,7 @@ export const guideCopy = {
 } satisfies Record<SiteLanguage, Record<string, string>>;
 
 const setupRU: Guide = {
-  modified: "2026-10-22",
+  modified: "2026-12-14",
   slug: "chrome-profile-shortcuts-mac-dock",
   title: "Как добавить профили Chrome отдельными ярлыками в Dock на Mac",
   shortTitle: "Свои профили — отдельными значками в Dock",
@@ -72,6 +72,7 @@ const setupRU: Guide = {
   takeaway: "Ярлык ProfileDock возвращает выбранное открытое окно Chrome. Он связан с одним окном, а не автоматически со всеми окнами профиля.",
   sections: [
     { id: "before-you-start", title: "Когда отдельный ярлык действительно удобен", paragraphs: [
+      "Если нужен только обычный значок Chrome в Dock, откройте Chrome, нажмите его значок в Dock, удерживая Control, и выберите «Параметры» → «Оставить в Dock». Так вы закрепите само приложение. Для отдельных значков, возвращающих выбранные открытые окна, настройте ProfileDock по инструкции ниже.",
       "Если вы весь день держите открытыми рабочую почту, личный профиль и несколько проектов, похожие окна Chrome легко перепутать. Постоянная картинка в Dock помогает возвращаться к одной и той же задаче без поиска в стопке окон.",
       "Начните со встроенных возможностей: кнопка профиля справа вверху Chrome переключает профили; Mission Control показывает открытые окна Mac. Если этого достаточно, дополнительное приложение не требуется. ProfileDock полезен, когда хочется закрепить конкретные рабочие окна отдельными узнаваемыми значками.",
       "В одном профиле может быть несколько окон. Для каждого можно создать свой ярлык. Это не отдельная установка Chrome: окна остаются частью Google Chrome и не становятся самостоятельными приложениями в Command–Tab.",
@@ -118,6 +119,7 @@ const setupRU: Guide = {
   ],
   sources: [
     { title: "Google: создание и переключение профилей Chrome", href: "https://support.google.com/chrome/answer/2364824?hl=ru" },
+    { title: "Apple: добавление приложений в Dock", href: "https://support.apple.com/ru-ru/guide/mac-help/mh35859/mac" },
     { title: "Apple: безопасное открытие приложений на Mac", href: "https://support.apple.com/ru-ru/102445" },
     { title: "Apple: Mission Control на Mac", href: "https://support.apple.com/ru-ru/guide/mac-help/mh35798/mac" },
     { title: "ProfileDock: выпуск и установка", href: releaseURL },
@@ -126,7 +128,7 @@ const setupRU: Guide = {
 };
 
 const setupEN: Guide = {
-  modified: "2026-10-22",
+  modified: "2026-12-14",
   slug: "chrome-profile-shortcuts-mac-dock",
   title: "How to add Chrome profile shortcuts to the Mac Dock",
   shortTitle: "Give each profile a familiar Dock icon",
@@ -136,6 +138,7 @@ const setupEN: Guide = {
   takeaway: "A ProfileDock shortcut returns to your chosen open Chrome window. It connects to one window, not automatically to every window in a profile.",
   sections: [
     { id: "before-you-start", title: "When a dedicated shortcut helps", paragraphs: [
+      "If you only want the ordinary Chrome icon in the Dock, open Chrome, Control-click its Dock icon, then choose Options → Keep in Dock. This pins Chrome itself. For separate icons that return to your chosen open windows, follow the ProfileDock setup below.",
       "If you keep work email, a personal profile, and several projects open all day, similar Chrome windows can be hard to tell apart. A permanent Dock picture gives you a familiar way back to the same task without searching through a stack of windows.",
       "Start with the built-in options: Chrome’s profile button at the top right switches profiles; Mission Control shows your open Mac windows. If those controls are enough, you do not need another app. ProfileDock helps when you want to pin specific working windows as separate, recognizable icons.",
       "One profile can have several windows, each with its own shortcut. This is not a separate Chrome installation: the windows remain part of Google Chrome and do not become independent Chrome entries in Command–Tab.",
@@ -182,6 +185,7 @@ const setupEN: Guide = {
   ],
   sources: [
     { title: "Google: create and switch Chrome profiles", href: "https://support.google.com/chrome/answer/2364824?hl=en" },
+    { title: "Apple: add apps to the Dock", href: "https://support.apple.com/en-mt/guide/mac-help/mh35859/mac" },
     { title: "Apple: safely open apps on your Mac", href: "https://support.apple.com/en-us/102445" },
     { title: "Apple: Mission Control on Mac", href: "https://support.apple.com/en-us/guide/mac-help/mh35798/mac" },
     { title: "ProfileDock: release and installation", href: releaseURL },
